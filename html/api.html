@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🍳 Recipe Finder</title>
+  <link rel="stylesheet" href="/css/api.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🍳 Recipe Finder</h1>
+      <p>Find delicious recipes from around the world!</p>
+    </header>
+
+    <section class="search-box">
+      <input type="text" class="search-input" placeholder="Type a meal name..." />
+      <button class="search-btn">Search</button>
+      <button id="back-btn" style="display:none;">Back</button>
+    </section>
+
+    <main id="meals-container"></main>
+  </div>
+
+  <script src="../js/api.js"></script>
+</body>
+</html>
